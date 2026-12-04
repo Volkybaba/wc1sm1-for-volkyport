@@ -1,0 +1,17 @@
+Put your Wing Commander + Secret Missions 1 game files HERE
+============================================================
+
+Put your own game files in this folder (wc1sm1dos/):
+- WC.EXE at the folder root (next to dosbox.conf)
+- Everything else in wc1sm1dos/GAMEDAT/ (MODULE.001, CAMP.001,
+  BRIEFING.001, INSTALL.DAT, TRANSFER.EXE, ...)
+
+The launcher runs WC.EXE in DOSBox and Secret Missions is selected
+from the game menu (Start Secret Missions).
+
+On first launch the launcher applies, once only:
+- the copy-protection skip (WC.EXE patch, original kept as .orig)
+- a clean SM1 save (slot 0, VOLKAN) so the menu entry opens
+
+Game data is NOT included in this port - you must supply your own
+legally owned copy. This file is only a placeholder; you may delete it.

@@ -1,0 +1,13 @@
+Put your Wing Commander + Secret Missions 1 game data files HERE
+==================================================================
+
+Put all game data files in this folder (wc1sm1dos/GAMEDAT/):
+MODULE.001, CAMP.001, BRIEFING.001, INSTALL.DAT, TRANSFER.EXE,
+SERIES.VGA, SHIP.V04, SHIP.V05, SHIP.V16, SHIP.V20, MIDGAME.V04,
+MIDGAME.V05, DISK.001-015, and the rest.
+
+WC.EXE goes at the folder ROOT (wc1sm1dos/), NOT in here.
+The launcher runs the root WC.EXE in DOSBox.
+
+Game data is NOT included in this port - you must supply your own
+legally owned copy. This file is only a placeholder; you may delete it.
