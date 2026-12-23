@@ -2,6 +2,8 @@
 
 # Wing Commander I SM1
 
+![Screenshot](screenshot.png)
+
 ## TR
 
 Wing Commander: The Secret Missions (1990) — DOS surumu, pakete dahil DOSBox ile calisir,
